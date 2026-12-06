@@ -1,5 +1,7 @@
 # Ethical Hacking Practice Lab (HTML)
 
+**Live demo:** https://master-creox.github.io/ethical-hacking-practice-lab/
+
 **Owner:** Akash Kumar (Master Creox), BCA Cybersecurity student
 **Status:** Practice lab v1 — HTML, phone + laptop, no install, no server.
 **Scope: PRACTICE ONLY, LAB ONLY.** This lab teaches ethical-hacking tools through guided simulations, quizzes and fictional lab cases. It does NOT hack real systems, accounts, WiFi networks or people, and it does NOT scan or attack anything from the browser.
